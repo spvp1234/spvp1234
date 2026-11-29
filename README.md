@@ -69,6 +69,8 @@ I like the part of biology where a structure becomes a picture and a picture bec
 
 **Visualization:** ray tracing · cartoon and surface rendering · camera animations · interactive 3D dashboards
 
+<img src="https://raw.githubusercontent.com/spvp1234/spvp1234/master/assets/tech-strip.png" alt="What I tend to work with: Python, PyTorch, NumPy, pandas, scikit-learn, Biopython, PyMOL, RCSB PDB, py3Dmol, Jupyter, Git, Linux/WSL, Streamlit, neural networks, and protein folding models" width="100%">
+
 ## Render strip
 
 <a href="https://spvp1234.github.io/Visualization-Portfolio/"><img src="https://raw.githubusercontent.com/spvp1234/Visualization-Portfolio/main/assets/pymol/6n7h_ptch1_interface.png" alt="Patched1 interface" width="23%"></a>
